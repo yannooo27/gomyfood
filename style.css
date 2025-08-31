@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.merriweather{
+      font-family: "merriweather";
+}
+
+.logo{
+     display: flex;
+     gap: 10px;
+     align-items: center;
+}
+.logo img{
+     width: 3.5rem;
+     border-radius: 30px;
+     cursor: pointer;
+}
+.navbar{
+        /* arriere plan de la navbar en noir*/
+     box-shadow:1px 1px 3px rgba(255, 255, 255, 0.55); /*creer une petite barre légèrement clair en dessous de la navbar*/
+     z-index: 99;
+}
+.navbar a{
+      color: #ffffff;
+      border-bottom: 5px solid transparent;
+      transition: padding bottom 0.5s ease-in-out, border color 0.3 ease;
+}
+.navbar a:hover{
+      padding-bottom: 10px;
+      border-bottom-color:#ffffff;
+      background-color: #e7c175;
+      color: #000000;
+}
+
+
+/*section hero*/
+.hero{
+     align-items: center;
+     text-align: center;
+     background: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.3)), url(images/hero4.jpg) center center ;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+     background-attachment: fixed; /*permet a l'image de la section hero de rester fixe , immobile*/
+     height: 800px;
+}
+.hero h1{
+     font-size: 3rem; 
+     font-weight: bold;
+     text-transform: uppercase;
+}
+.hero p{
+      font-size: 1.5rem;
+}
+
+.hero a{
+      color: #f01010;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: 500;
+      transition: all .5s ease;
+      background-color: #ffffff4f;
+      padding: 15px;
+      border-radius: 15px;
+}
+.hero a:hover{
+       background-color: #e7c175;
+       color: #000000;
+       border-radius: 15px;
+       padding: 15px;
+}
+
+.formulaire a{
+       text-decoration: none;
+       color: #f01010;
+       font-size: 1rem;
+        background-color: #00000028;
+      padding: 15px;
+      border-radius: 15px;
+       transition: all 0.5s ease;
+}     
+.formulaire a:hover{
+       background-color: #ecb342;
+       color: #000000;
+       padding: 15px;
+       border-radius: 30px;
+}

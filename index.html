@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Gomyfood</title>
+  <link rel="shortcut icon" href="images/logo gomyfood.jpeg" type="image/x-icon">
+  <meta name="description" content="restaurant">
+  <meta name="keywords" content="restaurant , Abidjan, Côte d'ivoire , manger, boire , détente, diner">
+  <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+
+
+<body>
+  <!-- barre de navigation -->
+
+  <nav class="navbar navbar-expand-lg bg-body-light text-light position-fixed w-100">
+    <div class="container">
+
+      <!-- logo -->
+      <div class="logo">
+        <img src="images/logo gomyfood.jpeg" alt="logo">
+        <h1 class="merriweather fs-3"> Gomyfood</h1>
+      </div>
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav merriweather fw-bold ms-auto ">
+          <li class="nav-item pe-4">
+            <a class="nav-link " aria-current="page" href="#accueil"> Accueil</a>
+          </li>
+          <li class="nav-item pe-4 ">
+            <a class="nav-link" href="#apropos"> A propos de notre </a>
+          </li>
+          <li class="nav-item pe-4">
+            <a class="nav-link" href="#menu"> Menu</a>
+          </li>
+          <li class="nav-item pe-4">
+            <a class="nav-link" href="#contacts"> Contactez-nous</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--section hero-->
+  <section class="hero d-flex justify-content-center align-items-center">
+    <div class="container my-5 py-5 ">
+      <div class="row text-light">
+        <h1 class="merriweather"> Des Saveurs Authentiques,</h1>
+        <p class="merriweather"> Offrez-vous un voyage culinaire entre tradition et modernité. Des plats créatifs, des
+          saveurs intenses et une ambiance inoubliable vous attendent.</p>
+      </div>
+      <div class="merriweather">
+        <a href="#"> Réservez une table</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!--section menu-->
+  <section class="menu py-5 merriweather text-light bg-dark ">
+    <div class="container">
+      <div class="row">
+        <h3 class="text-center merriweather mb-5"> Menu</h3>
+        <div class="container text-center">
+          <div class="row row-cols-1 row-cols-md-3 justify-content-center align-items-center">
+            <div class="col">
+              <h5> Entrées</h5>
+              <div class="card">
+                <img src="images/salade de fruit.jpg" class="card-img-fluid" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Salade de fruits</h5>
+                  <p class="card-text ">Savourez la fraîcheur et la douceur de nos salades de fruits,
+                    préparées chaque jour avec des fruits de saison soigneusement sélectionnés(kiwi, fraise, pomme , papaye, ananas) </p> <br>
+                    <p class="text-danger bg-black"> 5.000 Fcfa</p>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col">
+              <h5> Plats principaux</h5>
+              <div class="card">
+                <img src="images/Pizza.jpg" class="card-img-fluid" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Pizza</h5>
+                  <p class="card-text">Laissez-vous tenter par nos pizzas artisanales, préparées avec une pâte faite maison et des ingrédients frais.
+                    Garnies de fromages fondants, de sauces parfumées et de saveurs authentiques. </p> <br>
+                    <p class="text-danger bg-black"> 10.000 Fcfa</p>
+                </div>
+              </div>
+            </div>
+
+
+            <div class="col-">
+              <h5> Désserts</h5>
+              <div class="card">
+                <img src="images/cake.jpg" class="card-img-fluid" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Cakes</h5>
+                  <p class="card-text">Succombez à la douceur de nos cakes maison, moelleux et parfumés. Préparés avec des ingrédients de qualité et une touche de gourmandise.</p> <br>
+                  <p class="text-danger bg-black"> 3.000 Fcfa</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--section a propos de nous -->
+  <section class="apropos py-5 merriweather align-items-center ">
+    <div class="container">
+      <div class="row">
+        <h3 class="fs-2"> A propos de nous</h3>
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <p class="fs-4 d-flex">
+              Notre restaurant est né de l’envie de proposer une cuisine moderne et gourmande dans un cadre chaleureux
+              et décontracté. <br>
+              Nous travaillons avec des producteurs locaux pour garantir fraîcheur et qualité.
+              Ici, chaque détail compte : du dressage des assiettes à l’ambiance du lieu, tout est pensé pour faire de
+              votre visite un moment unique.
+            </p>
+          </div>
+          <div class="col-lg-6 text-end">
+            <img src="/images/notre resto.jpg" class="img-fluid rounded-5">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--formulaire-->
+  <section class="formulaire py-5 merriweather">
+    <div class="container text-center">
+      <div class="row">
+        <h2 class="mb-5"> passer une commande</h2>
+        <form>
+          <div class="col-md-6">
+            <div class="input-group mb-3">
+              <span class="input-group-text" id="basic-addon1"> </span>
+              <input type="text" class="form-control" placeholder="votre nom">
+            </div>
+
+            <div class="input-group mb-3">
+              <span class="input-group-text" id="basic-addon1"> </span>
+              <input type="email" class="form-control" placeholder="Votre email">
+            </div>
+          </div>
+          <div class="col">
+            <div class="mb-3">
+              <label for="exampleFormControlTextarea1" class="form-label"> Message</label>
+              <textarea class="form-control" id="exampleFormControlTextarea1" placeholder="entrer votre message"
+                rows="3"></textarea>
+            </div>
+          </div>
+
+        </form>
+        <div class="">
+          <a href="#"> Envoyer votre message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--footer-->
+  <section class="footer merriweather bg-black text-light py-5">
+    <div class="container">
+      <div class="row justify-content-center align-items-center">
+       <div class=" col-md-3">
+         <h2> JOURS </h2>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <p> Mardi et mercredi</p>
+            </li>
+            <li class="nav-item">
+              <p> Jeudi</p>
+            </li>
+            <li class="nav-item">
+              <p> vendredi</p>
+            </li>
+            <li class="nav-item">
+              <p> Samedi et dimanche</p>
+            </li>
+          </ul>
+       </div>
+
+       <div class="col-md-3">
+          <h2> HORAIRES</h2>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <p> De 14h à 00h</p>
+            </li>
+            <li class="nav-item">
+              <p> De 10h à 00h</p>
+            </li>
+            <li class="nav-item">
+              <p> De 10 à 00h</p>
+            </li>
+            <li class="nav-item">
+              <p> De 14h à 02h30</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h2> LIENS SOCIAUX </h2>
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <p> <i class="bi bi-facebook"></i> Facebook </p>
+            </li>
+            <li class="nav-item">
+              <p> <i class="bi bi-instagram"></i> Instagram</p>
+            </li>
+            <li class="nav-item">
+              <p> <i class="bi bi-twitter"></i> Twitter</p>
+            </li>
+            <li class="nav-item">
+              <p> <i class="bi bi-google"></i> gomyfood@gmail.com</p>
+            </li>
+          </ul>
+        </div>
+
+        <h6 class="text-center mt-5"> Gomyfood 2025, copyright</h6>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <script src="bootstrap-5.3.7-dist/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
